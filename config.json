@@ -1,0 +1,20 @@
+{
+    "listen_host": "0.0.0.0",
+    "services": {
+        "ssh": {
+            "port": 2222
+        },
+        "http": {
+            "port": 8080,
+            "banner": "HTTP/1.1 200 OK\r\nServer: Apache/2.4.41\r\n\r\n"
+        },
+        "ftp": {
+            "port": 2121,
+            "banner": "220 Welcome to FTP Server\r\n"
+        },
+        "telnet": {
+            "port": 2323,
+            "banner": "Welcome to Router Console\r\nlogin: "
+        }
+    }
+}
