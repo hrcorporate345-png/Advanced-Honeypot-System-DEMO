@@ -17,6 +17,6 @@ Deploy it only on systems you own or have permission to test.
 
 ## How to Run
 ```bash
-git clone https://github.com/yourusername/pyhoneypot.git
+git clone https://github.com/hrcorporation345-pnd/pyhoneypot.git
 cd pyhoneypot
 python3 honeypot.py
