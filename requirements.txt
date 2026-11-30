@@ -1,0 +1,2 @@
+# PyHoneypot uses only Python standard libraries
+# No external packages required!
